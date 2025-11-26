@@ -1,0 +1,78 @@
+.form-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+.form-container div img {
+    height: 100%;
+}
+
+.form-container > div,
+.form-container form {
+    flex: 0 0 50%;
+}
+
+.form-container form {
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.form-container form h1 {
+    font-size: 45px;
+}
+
+.form-container form > p {
+    font-size: 18px;
+    line-height: 1.4;
+    margin-bottom: 20px;
+}
+
+.form-container form input {
+    padding: 15px;
+    width: 90%;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    border: none;
+    background-color: #eee;
+    outline: 1px solid transparent;
+    transition: .4s;
+}
+
+.form-container form input:focus {
+    outline-color: #ccc;
+}
+
+.form-container form > a {
+    display: block;
+    margin-bottom: 10px;
+    text-align: right;
+    width: 90%;
+}
+
+.form-container form button {
+    padding: 15px;
+    width: 90%;
+    border-radius: 5px;
+    border: 0;
+    font-size: 18px;
+    background-color: #a648ff;
+    color: #fff;
+    display: block;
+    margin-bottom: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: .4s;
+}
+
+.form-container form button:hover {
+    background-color: #ae60f8;
+}
+
+.form-container form div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
